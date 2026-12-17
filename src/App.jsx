@@ -109,7 +109,7 @@ function App() {
       </div>
       <Container>
         <Row>
-          <Col md={3}>
+          <Col md={4}>
             <Card className="add-item-card">
               <Card.Body>
                 <Card.Title>Add New Item</Card.Title>
@@ -206,7 +206,7 @@ function App() {
               </Card.Body>
             </Card>
           </Col>
-          <Col md={9}>
+          <Col md={8}>
             <h3>Inventory</h3>
             <div className="location-filter-bar">
               {locations.map((location) => {

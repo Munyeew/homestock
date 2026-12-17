@@ -1,19 +1,8 @@
-html,
-body,
 #root {
   width: 100%;
   min-height: 100%;
   margin: 0;
   background-color: #d6c3c3;
-}
-
-body {
-  color: #4b5140;
-  font-family: Georgia, serif;
-}
-
-#root {
-  min-height: 100vh;
   text-align: left;
 }
 
@@ -28,7 +17,6 @@ body {
   height: 60px;
   object-fit: contain;
 }
-
 .header {
   display: flex;
   justify-content: space-between;
