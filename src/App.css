@@ -1,0 +1,116 @@
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  background-color: #d6c3c3;
+}
+
+body {
+  color: #4b5140;
+  font-family: Georgia, serif;
+}
+
+#root {
+  min-height: 100vh;
+  text-align: left;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-logo {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.total-items {
+  background: #64785b;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  color: rgb(255, 253, 252);
+}
+
+.location-filter-bar button {
+  flex-shrink: 0;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.location-filter-bar .btn-dark {
+  background-color: #64785b;
+  border-color: #64785b;
+}
+
+.location-filter-bar .btn-outline-secondary {
+  color: #64785b;
+  border-color: #9da78b;
+}
+
+.location-filter-bar .btn-outline-secondary:hover {
+  background-color: #64785b;
+  color: white;
+}
+
+.add-item-card .btn-primary {
+  background-color: #64785b;
+  border-color: #64785b;
+}
+
+.add-item-card .btn-primary:hover {
+  background-color: #4f6348;
+  border-color: #4f6348;
+}
+.location-filter-bar {
+  display: flex;
+  gap: 12px;
+  padding: 15px 0;
+}
+
+.location-filter-bar button {
+  flex-shrink: 0;
+  border-radius: 20px;
+  padding: 10px 10px;
+}
+.inventory-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(58, 52, 46, 0.14);
+}
+
+.inventory-card .card-body {
+  padding: 18px;
+}
+.inventory-card .card-img-top {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+  margin: 15px auto;
+}
+.inventory-card .card-title {
+  color: rgba(163, 32, 32, 0.902);
+  font-weight: 700;
+}
+
+.item-category {
+  color: #71845f;
+  font-weight: 600;
+}
+
+.item-expiration {
+  color: #b47762;
+  font-size: 14px;
+}
